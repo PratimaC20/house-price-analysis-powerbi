@@ -104,11 +104,11 @@ DIVIDE(
 )
 ```
 
-### `Offer to SQM Ration`
+### `Offer to SQM Ratio`
 * **Purpose:** Calculates the average initial offer price per square meter using the `Offer Price` calculated column.
 * **Example Formula:**
 ```dax
-Offer to SQM Ration = 
+Offer to SQM Ratio = 
 DIVIDE(
     SUM(Housing[Offer Price]),
     SUM(Housing[area_sqm])
